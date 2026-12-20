@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Minogar28/Minogar28/main/migue%20dev.png" alt="Profile Banner" width="100%">
 
-# 👋 ¡Hola! Soy Miguelito
+# 👋 ¡Hola! Soy Miguel Ángel
 
 <div align="center">
 
