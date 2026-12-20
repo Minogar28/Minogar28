@@ -1,185 +1,159 @@
-<img src="https://raw.githubusercontent.com/Minogar28/Minogar28/main/migue%20dev.png" alt="Profile Banner" style="border-radius: 15px; width: 100%; display: block; margin-bottom: 20px;">
+<img src="https://raw.githubusercontent.com/Minogar28/Minogar28/main/migue%20dev.png" alt="Profile Banner" width="100%">
 
 # 👋 ¡Hola! Soy Miguelito
 
 <div align="center">
-  
-  > 💻 **Full Stack Developer** | ⚡ **Automatizador nato** | 🌍 **Bilingüe** | 🚀 **Innovador de software**
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/minogar28)
-  [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/minogar28)
-  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miguelito@gmail.com)
-  
+
+### 💻 Full Stack Developer | 🤖 IA & Automatización | 🌍 Bilingüe
+
+**Miguel Ángel Noel García**
+
+📍 Cartagena, Colombia 🇨🇴 | 🎓 Ingeniería de Sistemas, décimo semestre
+
+💼 Full-Stack Developer en Innovations Analytics S.A.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ming-7ba4072a4/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Minogar28)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minogar28@gmail.com)
+
 </div>
 
 ---
 
 ## 🎯 Sobre mí
 
-Me encanta **automatizar procesos**, **innovar con nuevas tecnologías** y crear soluciones que sean tanto **funcionales** como **visualmente atractivas**.
+Soy desarrollador **Full Stack** y estudiante de **Ingeniería de Sistemas en la Universidad de Cartagena**, actualmente en décimo semestre.
 
-Soy un apasionado de la **arquitectura de software** (sí, me gusta arquetipar sistemas pero lo digo con flow 😎). Desde Cartagena, Colombia 🇨🇴, creo soluciones que transforman ideas en realidad con código limpio y visión estratégica.
+Me apasiona diseñar soluciones de software escalables, automatizar procesos empresariales e integrar inteligencia artificial en aplicaciones modernas.
 
-> *"El código es poesía, la automatización es libertad"* ✨
+- 💻 Desarrollo Full Stack con tecnologías modernas.
+- 🤖 Integración de modelos de IA y agentes inteligentes.
+- ⚡ Automatización de procesos mediante n8n.
+- 🏥 Transformación digital y aplicaciones para el sector salud.
+- 🗄️ Modelado y administración de bases de datos SQL y NoSQL.
+- 🔗 Desarrollo e integración de APIs RESTful.
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### 💻 **Lenguajes de Programación**
+### 💻 Lenguajes de programación
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### 🎨 **Frontend & UI/UX**
+### 🎨 Frontend y desarrollo multiplataforma
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-### ⚙️ **Backend & Automatización**
+### ⚙️ Backend y APIs
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-FF6D00?style=for-the-badge&logo=n8n&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge&logo=postman&logoColor=white)
 
-### 🤖 **IA & Integraciones**
+### 🤖 Inteligencia artificial y LLMs
 
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white)
-![Meta WhatsApp API](https://img.shields.io/badge/WhatsApp%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6C3FC5?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge)
 
-### 🗄️ **Bases de Datos**
+### ⚡ Automatización e integraciones
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=postman&logoColor=white)
+
+### 🗄️ Bases de datos
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### ☁️ **DevOps & Hosting**
+### ☁️ Cloud y herramientas
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📊 Mis Estadísticas
+# 💼 Experiencia profesional
+
+### 🚀 Innovations Analytics S.A. | Full-Stack Developer
+
+**2026 - Actualidad**
+
+- Diseño y desarrollo de soluciones de software robustas y escalables.
+- Desarrollo Full Stack con React, Node.js, JavaScript, Python, Java, .NET y C++.
+- Automatización de procesos operativos con n8n e integración de OpenAI, DeepSeek, Gemini y Ollama.
+- Desarrollo y consumo de APIs RESTful.
+- Modelado y gestión de PostgreSQL, SQL Server, MySQL y MongoDB.
+- Control de versiones mediante GitHub.
+
+### 💻 Tiserium S.A. | Full-Stack Developer
+
+**2024 - 2025**
+
+- Desarrollo de soluciones empresariales basadas en tecnologías web.
+- Automatización de procesos usando n8n e integración de modelos de inteligencia artificial.
+- Desarrollo con React, Node.js, JavaScript, Python, Java, C++,
+  C# y .NET.
+- Integración de APIs RESTful, gestión de bases de datos SQL y MongoDB.
+- Gestión de versiones y despliegues con GitHub.
+
+
+---
+
+# 🌍 Idiomas
+
+- 🇨🇴 **Español:** Nativo.
+- 🌍 **Inglés:** Avanzado (C1).
+
+---
+
+# 🚀 Áreas de especialización
+
+- 💻 Desarrollo Full Stack y aplicaciones escalables.
+- 🤖 Inteligencia artificial, LLMs y agentes inteligentes.
+- ⚡ Automatización de procesos con n8n.
+- 🗄️ Diseño y administración de bases de datos.
+- 🔗 Integración de APIs RESTful.
+- 🏗️ Arquitectura de software.
+
+---
+
+# 🎯 Objetivos profesionales
+
+- 🚀 Continuar desarrollando soluciones Full Stack escalables.
+- 🤖 Profundizar en arquitecturas basadas en inteligencia artificial.
+- ⚡ Crear sistemas de automatización empresarial.
+- ☁️ Ampliar mis conocimientos de cloud y arquitectura de software.
+- 🌍 Participar en proyectos internacionales de desarrollo.
+
+---
+
+# 📞 ¡Conectemos!
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Minogar28&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
+### ¿Tienes una idea, proyecto o propuesta de colaboración?
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Minogar28&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
+**Ya sabes lo que dicen ¡Si puedes imaginarlo, puedes programarlo!**
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ming-7ba4072a4/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Minogar28)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minogar28@gmail.com)
 
-### 📈 **Contribuciones Recientes**
-
-![Contribution Graph](https://github-readme-streak-stats.herokuapp.com/?user=Minogar28&theme=radical&hide_border=true&background=0D1117)
-
----
-
-## 🚀 Lo que me gusta hacer
-
-<table>
-  <tr>
-    <td>⚡ Automatizar flujos con <b>n8n</b> y APIs</td>
-    <td>🎨 Innovar en <b>UI/UX</b> con React + Vite</td>
-  </tr>
-  <tr>
-    <td>🛡️ Diseñar <b>arquitecturas escalables</b></td>
-    <td>🗄️ Jugar con <b>SQL y NoSQL</b></td>
-  </tr>
-  <tr>
-    <td>🤖 Explorar <b>IA aplicada</b> a procesos</td>
-    <td>📱 Integrar <b>WhatsApp Business API</b></td>
-  </tr>
-  <tr>
-    <td>💾 Optimizar <b>bases de datos</b></td>
-    <td>🔧 Crear <b>herramientas custom</b></td>
-  </tr>
-</table>
-
----
-
-## 🎯 Objetivos Actuales
-
----
-
-## 💼 Proyectos Destacados
-
-### 🤖 **AutoFlow - Sistema de Automatización**
-> Plataforma de automatización con n8n, IA y WhatsApp API
-- **Tech:** Node.js, React, n8n, MongoDB, OpenAI
-- **Features:** Automatización inteligente, chatbots con IA, integraciones WhatsApp
-- ⭐ [Ver Repositorio](https://github.com/Minogar28/autoflow)
-
-### 📊 **DataViz Pro - Dashboard Avanzado**
-> Dashboard reactivo con visualización de datos en tiempo real
-- **Tech:** React, TypeScript, Vite, Tailwind CSS, Firebase
-- **Features:** Gráficos dinámicos, análisis en tiempo real, exportación de datos
-- ⭐ [Ver Repositorio](https://github.com/Minogar28/dataviz-pro)
-
-### 🌐 **Full Stack API Commerce**
-> API REST completa para e-commerce con autenticación JWT
-- **Tech:** Node.js, Express, PostgreSQL, Docker, AWS
-- **Features:** Autenticación segura, pagos integrados, gestión de inventario
-- ⭐ [Ver Repositorio](https://github.com/Minogar28/api-commerce)
-
----
-
-## 🎓 Skills & Certificaciones
-
----
-
-## 📞 Vamos a conectar
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/minogar28)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/minogar28)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/minogar28)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miguelito@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=web&logoColor=white)](https://minogar28.dev)
-
-</div>
-
----
-
-## 💡 Fun Facts
-
-| 🎭 | Me gusta experimentar con acentos y expresiones culturales |
-|---|---|
-| ☕ | El café es mi compañero fiel de código |
-| 🎵 | La música me acompaña en cada commit |
-| 🌍 | Cartagena, Colombia: mi base para crear e innovar |
-| 🎮 | Gamer en mis tiempos libres |
-| 📚 | Lector de tecnología y filosofía |
-| 🚀 | Obsesionado con optimizar todo |
-
----
-
-## 🌟 Si te gusta mi trabajo...
-
-<div align="center">
-
-⭐ **Dale una estrella en mis repos**  
-🔗 **Sígueme para más contenido**  
-💬 **Colaboremos en algo increíble**
-
----
-
-> *"El único límite es tu imaginación. El código solo es el vehículo."* 🚀
-
-**Last Updated:** 2026-04-13
+**Miguel Ángel Noel García | Full Stack Developer**
 
 </div>
